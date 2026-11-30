@@ -6,9 +6,16 @@
   <description>목포 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://mokpo.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 09:10:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>목포영산초등학교 학부모님이 묻는, 글의 사건 순서를 헷갈리는 아이</title>
+    <link>https://mokpo.slovrest.com/blog/mokpo-yeongsan-es-sageon-sunseo-hekkallinda.html</link>
+    <guid>https://mokpo.slovrest.com/blog/mokpo-yeongsan-es-sageon-sunseo-hekkallinda.html</guid>
+    <description>이야기를 다 읽고도 무슨 일이 먼저 일어났는지 순서를 헷갈리는 아이가 많아요. 목포영산초등학교 학생이 사건 순서를 정리하며 읽는 연습법을 정리했어요.</description>
+    <pubDate>Mon, 30 Nov 2026 09:10:00 +0900</pubDate>
+  </item>
   <item>
     <title>목포유달중학교 학부모님이 묻는 영어 단어 철자는 쓰는데 소리 내어 읽지 못하는 아이</title>
     <link>https://mokpo.slovrest.com/blog/mokpo-yudal-ms-yeongeo-cheolja-neun-ajiman-bareum-molla.html</link>
