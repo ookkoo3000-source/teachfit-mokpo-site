@@ -6,9 +6,16 @@
   <description>목포 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://mokpo.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 09:10:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>목포옥암초등학교 학부모님이 묻는, 동화책은 읽는데 설명하는 글은 어려워하는 아이</title>
+    <link>https://mokpo.slovrest.com/blog/mokpo-okam-es-seolmyeonggeul-eoryeowohanda.html</link>
+    <guid>https://mokpo.slovrest.com/blog/mokpo-okam-es-seolmyeonggeul-eoryeowohanda.html</guid>
+    <description>동화책은 재밌게 잘 읽는데 교과서 설명하는 글만 보면 어려워하는 아이가 많아요. 목포옥암초등학교 학생이 설명하는 글에 익숙해지는 연습법을 정리했어요.</description>
+    <pubDate>Wed, 02 Dec 2026 09:10:00 +0900</pubDate>
+  </item>
   <item>
     <title>목포북교초등학교 학부모님이 묻는 정사각형도 직사각형이라는 말을 이해 못 하는 아이</title>
     <link>https://mokpo.slovrest.com/blog/mokpo-bukgyo-es-jeongsagakhyeong-do-jiksagakhyeong.html</link>
